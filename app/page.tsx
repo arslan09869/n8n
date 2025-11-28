@@ -1,65 +1,39 @@
-import Image from "next/image";
+import NVG8TextScrollAnimation from "@/components/nvg8-text-scroll-animation";
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
+    <div className="overflow-hidden">
+      <NVG8TextScrollAnimation />
+                {/* <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 54 48"
+                  className="icon icon-diamond scale h-10 w-10"
+                >
+                  {" "}
+                  <path
+                    fill="#C7FF69"
+                    stroke="#141414"
+                    strokeWidth="0.522"
+                    d="M.261 2.925A2.664 2.664 0 0 1 2.925.26H34.75c.865 0 1.675.42 2.175 1.126l14.902 21.075a2.66 2.66 0 0 1 0 3.076L36.926 46.613a2.66 2.66 0 0 1-2.175 1.126H2.925A2.664 2.664 0 0 1 .26 45.075z"
+                  />{" "}
+                  <path
+                    fill="#141414"
+                    d="m20.039 22.732-3.861-3.861a1.65 1.65 0 0 0-2.334 0l-3.86 3.86a1.65 1.65 0 0 0 0 2.334l3.86 3.861a1.65 1.65 0 0 0 2.334 0l3.86-3.86a1.65 1.65 0 0 0 0-2.334M21.731 21.04a1.65 1.65 0 0 0 2.334 0l3.86-3.862a1.65 1.65 0 0 0 0-2.334l-3.86-3.86a1.65 1.65 0 0 0-2.334 0l-3.86 3.86a1.65 1.65 0 0 0 0 2.334zM24.269 26.96a1.65 1.65 0 0 0-2.334 0l-3.86 3.862a1.65 1.65 0 0 0 0 2.334l3.86 3.86a1.65 1.65 0 0 0 2.334 0l3.86-3.86a1.65 1.65 0 0 0 0-2.334zM36.017 22.935l-3.861-3.861a1.65 1.65 0 0 0-2.334 0l-3.86 3.86a1.65 1.65 0 0 0 0 2.334l3.86 3.861a1.65 1.65 0 0 0 2.334 0l3.86-3.86a1.65 1.65 0 0 0 0-2.334"
+                  />{" "}
+                </svg> */}
+      {/* <svg
+        viewBox="0 0 332 46"
+        fill="none"
+        className="bg"
+        // {...props}
+      >
+        <path
+          d="M1 7C1 3.68629 3.68629 1 7 1L308.652 1C310.2 1 311.689 1.59835 312.806 2.66999L329.486 18.67C331.948 21.0317 331.948 24.9683 329.486 27.33L312.806 43.33C311.689 44.4016 310.2 45 308.652 45L7.00001 45C3.6863 45 1 42.3137 1 39V7Z"
+          fill="#232323"
+          stroke="white"
+          strokeOpacity="0.1"
         />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
+      </svg> */}
     </div>
   );
 }
